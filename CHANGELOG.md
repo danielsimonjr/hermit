@@ -29,6 +29,7 @@ Changes are grouped by software version. Entries under Unreleased describe work 
 
 ### Changed
 
+- The Pytest workflow uses Ubuntu 24.04 for the nested bubblewrap sandbox tests.
 - Hermit requires Python 3.12+ (was 3.11+): the upstream Harness² package of the `harness2` group supports Python
   3.12 and 3.13 only, so `--group all` failed on Python 3.11.
 - The optional Evolvers' dependencies are dependency groups in `pyproject.toml` (`gepa`, `skillopt`, `harness2`,

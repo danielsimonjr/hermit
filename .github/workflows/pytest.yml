@@ -14,7 +14,8 @@ concurrency:
 
 jobs:
   pytest:
-    runs-on: ubuntu-latest
+    # On Ubuntu 26.04 the namespace probe passed, but nested bubblewrap calls failed.
+    runs-on: ubuntu-24.04
     steps:
       - name: Check out sources
         uses: actions/checkout@v7
